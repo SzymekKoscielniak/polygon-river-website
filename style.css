@@ -1,0 +1,94 @@
+:root {
+  --bg: #e8f5e2;
+  --primary: #3db858;
+  --light: #7ee890;
+  --sky: #58c8ff;
+  --gold: #f5c518;
+  --text: #1a6b2e;
+  --panel: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, -apple-system, sans-serif;
+  background: var(--bg);
+  color: #234;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.hero {
+  background: linear-gradient(180deg, var(--sky) 0%, var(--light) 100%);
+  text-align: center;
+  padding: 56px 24px 72px;
+  border-bottom: 4px solid var(--text);
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(26, 107, 46, 0.35);
+}
+
+.hero h1 {
+  color: var(--text);
+  font-size: 2.4rem;
+  margin: 20px 0 8px;
+  letter-spacing: 0.5px;
+}
+
+.tagline {
+  color: #12401f;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+main {
+  margin-top: -40px;
+}
+
+.card {
+  background: var(--panel);
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 18px rgba(26, 107, 46, 0.12);
+}
+
+.card h2 {
+  color: var(--primary);
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+.project h3 {
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 32px 24px;
+  color: #567;
+  font-size: 0.9rem;
+}

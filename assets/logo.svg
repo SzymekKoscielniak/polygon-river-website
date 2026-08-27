@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <clipPath id="round">
+      <rect x="0" y="0" width="200" height="200" rx="40" ry="40"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <!-- background sky -->
+    <rect x="0" y="0" width="200" height="200" fill="#e8f5e2"/>
+    <polygon points="0,0 200,0 200,60 0,90" fill="#58c8ff"/>
+
+    <!-- sun -->
+    <circle cx="150" cy="45" r="20" fill="#f5c518"/>
+
+    <!-- back mountains (low poly) -->
+    <polygon points="0,110 40,60 75,95 110,55 150,100 200,70 200,120 0,120" fill="#7ee890"/>
+
+    <!-- front mountains (low poly, darker) -->
+    <polygon points="0,130 35,90 70,125 95,85 130,120 160,90 200,115 200,145 0,145" fill="#3db858"/>
+
+    <!-- river (polygon shapes flowing down) -->
+    <polygon points="85,120 115,120 150,150 130,150" fill="#58c8ff"/>
+    <polygon points="70,145 145,145 170,175 45,175" fill="#58c8ff"/>
+    <polygon points="45,175 170,175 190,200 25,200" fill="#7ee890" fill-opacity="0.5"/>
+    <polygon points="60,175 155,175 175,200 40,200" fill="#58c8ff"/>
+
+    <!-- river highlight facets -->
+    <polygon points="85,120 100,120 112,140 92,140" fill="#ffffff" fill-opacity="0.35"/>
+    <polygon points="90,175 130,175 140,200 78,200" fill="#ffffff" fill-opacity="0.25"/>
+
+    <!-- foreground low-poly banks -->
+    <polygon points="0,150 45,175 25,200 0,200" fill="#1a6b2e"/>
+    <polygon points="200,150 155,175 175,200 200,200" fill="#1a6b2e"/>
+
+    <!-- border frame -->
+    <rect x="4" y="4" width="192" height="192" rx="36" ry="36" fill="none" stroke="#1a6b2e" stroke-width="4"/>
+  </g>
+</svg>
